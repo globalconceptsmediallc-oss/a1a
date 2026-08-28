@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- =========================================================
+   A1 Action Safe & Lock
+   File: sitemap.xml
+   Version: 1.1.0
+   Status: Production
+   Purpose: Production XML sitemap.
+
+   Change Notes:
+   - Adds https://www.a1actionsafeandlock.com/marine-locksmith-services
+   - Preserves all existing production URLs.
+   ========================================================= -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
@@ -27,6 +38,10 @@
 
   <url>
     <loc>https://www.a1actionsafeandlock.com/automotive-locksmith-services</loc>
+  </url>
+
+  <url>
+    <loc>https://www.a1actionsafeandlock.com/marine-locksmith-services</loc>
   </url>
 
   <url>
