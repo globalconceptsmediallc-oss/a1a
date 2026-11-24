@@ -1,9 +1,10 @@
 <!--
 File: cape-canaveral-locksmith.html
-Version: 1.0.0
+Version: 1.0.1
 Status: Production Road-Test Candidate
 Purpose: Cape Canaveral locksmith service-area page.
 Change Notes:
+- Fixed Locksmith JSON-LD syntax (missing comma and closing brace).
 - Shortened HTML title to resolve SEMrush overlong title-tag warning.
 - Matched Open Graph title to the corrected page title.
 - Preserved all other supplied production content.
@@ -67,7 +68,7 @@ Change Notes:
       "Cape Canaveral FL",
       "Brevard County FL"
     ],
-    "description": "24/7 mobile locksmith service in Cape Canaveral, Florida including emergency, residential, commercial, automotive, and safe services."
+    "description": "24/7 mobile locksmith service in Cape Canaveral, Florida including emergency, residential, commercial, automotive, and safe services.",
     "address": {
   "@type": "PostalAddress",
   "streetAddress": "2460 Aurora Rd",
@@ -76,7 +77,8 @@ Change Notes:
   "postalCode": "32935",
   "addressCountry": "US"
   }
-  </script>
+}
+</script>
 
   <script src="/js/seo-canonical.js"></script>
 </head>
