@@ -1,3 +1,71 @@
+/* =========================================================
+   A1 Action Safe & Lock
+   File: js/includes.js
+   Version: 1.0.0
+   Date: 2026-12-08
+   Purpose: Shared components and customer inquiry intent tracking.
+   Change: GCM OS Work Item #73 / Investigation #126.
+   Preserves existing partial loading, navigation and sale controls.
+   ========================================================= */
+
+// ===== CUSTOMER INQUIRY INTENT TRACKING (GA4) =====
+// One delegated listener covers static links and dynamically loaded partials.
+// Track link activation, not completed phone calls or sent emails.
+// Do not send raw phone numbers, email addresses, or contact link text.
+(() => {
+  "use strict";
+  const measurementId = "G-V5FTYT8J50";
+  const phoneOptions = Object.freeze({
+    "13217524444": "primary_office",
+    "13212420020": "secondary_office",
+    "17725640110": "vero_beach"
+  });
+
+  if (window.__a1InquiryTrackingV1) return;
+  window.__a1InquiryTrackingV1 = true;
+
+  document.addEventListener("click", (event) => {
+    const target = event.target;
+    const element = target && typeof target.closest === "function"
+      ? target
+      : target && target.parentElement;
+    const link = element && typeof element.closest === "function"
+      ? element.closest("a[href]")
+      : null;
+    if (!link || typeof window.gtag !== "function") return;
+
+    const href = (link.getAttribute("href") || "").trim();
+    let eventName;
+    let contactOption;
+
+    if (/^tel:/i.test(href)) {
+      const digits = href.slice(4).split(/[;?]/)[0].replace(/\D/g, "");
+      const normalized = digits.length === 10 ? "1" + digits : digits;
+      contactOption = Object.hasOwn(phoneOptions, normalized)
+        ? phoneOptions[normalized]
+        : "other_phone";
+      eventName = "office_calls";
+    } else if (/^mailto:/i.test(href)) {
+      contactOption = "email";
+      eventName = "email_click";
+    } else {
+      return;
+    }
+
+    // Leave the existing Google tag, consent settings and link behavior intact.
+    // A tracking failure must never prevent a customer from making contact.
+    try {
+      window.gtag("event", eventName, {
+        send_to: measurementId,
+        contact_option: contactOption,
+        page_path: window.location.pathname
+      });
+    } catch (error) {
+      console.warn("A1 inquiry tracking could not send event:", error);
+    }
+  }, true);
+})();
+
 // ===== GLOBAL SALE TOGGLE =====
 const SALE_ACTIVE = true;
 
