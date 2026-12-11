@@ -1,0 +1,68 @@
+/* A1 Action Safe & Lock | homepage-v1.0.6.css | Version 1.0.6 | 2026-12-11
+   Work Item #75. Explicitly versioned homepage styles to prevent cached base CSS from overriding the approved design. */
+
+.site-header .logo { gap: 12px; }
+.site-header .logo .header-brand-mark { width: 64px; height: 64px; object-fit: contain; border-radius: 0; flex: 0 0 64px; }
+.site-header .logo .header-brand-name { display: flex; flex-direction: column; gap: 6px; font-size: clamp(1rem, 1.55vw, 1.4rem); font-weight: 800; white-space: normal; line-height: 1.12; }
+.site-header .logo .header-brand-tagline { font-size: .66rem; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; padding-bottom: 4px; border-bottom: 2px solid #f5bd1c; }
+.a1-homepage .site-header .container { max-width: 1500px; padding-inline: clamp(20px, 4.2vw, 70px); }
+.home-hero-refined { position: relative; isolation: isolate; overflow: hidden; background: #111; padding: 0; }
+.home-hero-refined .hero-content { max-width: 1500px; display: block; position: static; padding: clamp(35px, 4vw, 64px) clamp(20px, 4.6vw, 76px); min-height: clamp(480px, 38vw, 630px); }
+.home-hero-refined .hero-left { position: relative; z-index: 2; width: 48%; max-width: 670px; }
+.home-hero-refined .hero-left .eyebrow { color: #f5bd1c; font-size: clamp(.8rem, 1.1vw, 1.03rem); letter-spacing: .12em; margin-bottom: 13px; }
+.home-hero-refined .hero-left h1 { max-width: none; font-size: clamp(2.1rem, 3.25vw, 3.45rem); line-height: 1.08; letter-spacing: -.035em; font-weight: 800; text-wrap: balance; margin-bottom: 16px; }
+.home-hero-refined .hero-sub { font-size: clamp(1.15rem, 1.75vw, 1.65rem); line-height: 1.2; }
+.home-hero-refined .hero-desc { font-size: clamp(1rem, 1.2vw, 1.15rem); line-height: 1.55; margin-bottom: 24px; }
+.home-hero-refined .hero-desc a { color: #ffda69; text-decoration: underline; text-underline-offset: .16em; }
+.home-hero-refined .hero-desc a:hover,.home-hero-refined .hero-desc a:focus-visible { color: #fff; }
+.home-hero-refined .hero-actions { gap: 12px; margin-bottom: 24px; }
+.home-hero-refined .hero-actions .button { min-height: 52px; padding: 12px 20px; font-size: 1rem; }
+.home-hero-refined .hero-actions .button-secondary { background: transparent; color: #f5bd1c; border: 2px solid #f5bd1c; }
+.home-hero-refined .hero-actions .button-secondary:hover,.home-hero-refined .hero-actions .button-secondary:focus-visible { background: #f5bd1c; color: #111; }
+.home-hero-refined .hero-trust-strip { font-size: .82rem; gap: 9px 15px; align-items: center; color: #fff; }
+.home-hero-refined .hero-trust-strip span { display: inline-flex; align-items: center; gap: 7px; }
+.home-hero-refined .hero-trust-strip span:not(:last-child)::after { display: none; }
+.home-hero-refined .hero-trust-strip .home-service-icon { width: 24px; height: 24px; flex: 0 0 24px; color: #f5bd1c; }
+.home-hero-refined .hero-alt-numbers { font-size: .82rem; color: #dedede; }
+.home-hero-refined .hero-right { position: absolute; z-index: -1; inset: 0 0 0 auto; width: 56%; padding: 0; display: block; }
+.home-hero-refined .hero-right img.hero-vehicle-photo { display: block; width: 100%; max-width: none; height: 100%; border-radius: 0; object-fit: cover; object-position: center 50%; margin: 0; }
+.home-hero-refined .hero-right::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg,#111 0%,rgba(17,17,17,.88) 7%,rgba(17,17,17,.42) 15%,transparent 32%); pointer-events: none; }
+.home-services-refined { padding: 30px 0 48px; }
+.home-services-refined .container { max-width: 1500px; padding-inline: clamp(20px,4.6vw,76px); }
+.home-services-refined .section-heading { max-width: none; text-align: center; margin: 0 0 24px; }
+.home-services-refined .section-heading .eyebrow { display: none; }
+.home-services-refined .section-heading h2 { display: flex; align-items: center; justify-content: center; gap: 24px; font-size: clamp(1.5rem,2.5vw,2.3rem); font-weight: 800; }
+.home-services-refined .section-heading h2::before,.home-services-refined .section-heading h2::after { content: ""; flex: 1; height: 2px; background: #f5bd1c; }
+.home-services-refined .section-heading .section-intro { max-width: 900px; margin: 0 auto; font-size: .95rem; }
+.home-service-primary { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 0; }
+.home-services-refined .home-service-card { display: grid; grid-template-columns: 43px minmax(0,1fr); column-gap: 12px; align-content: start; padding: 18px 22px; border: 0; border-radius: 0; box-shadow: none; background: #fff; min-width: 0; }
+.home-services-refined .home-service-card + .home-service-card { border-left: 1px solid #e3e3e3; }
+.home-service-card .home-service-icon { width: 40px; height: 40px; color: #be1e2d; }
+.home-service-card h3 { font-size: clamp(1.1rem,1.5vw,1.4rem); font-weight: 800; line-height: 1.15; align-self: center; margin: 0; }
+.home-service-card p { grid-column: 1/-1; margin: 12px 0; font-size: .95rem; line-height: 1.5; }
+.home-service-card .button { grid-column: 1/-1; justify-self: start; min-height: 0; padding: 0; background: transparent; color: #9f1d22; border: 0; font-size: .9rem; text-decoration: underline; text-underline-offset: .15em; }
+.home-service-card .button:hover { background: transparent; color: #111; transform: none; }
+.home-services-refined .home-service-secondary { grid-template-columns: repeat(2,minmax(0,1fr)); margin-top: 24px; }
+@media (max-width: 1050px) {
+ .home-hero-refined .hero-left { width: 53%; }
+ .home-hero-refined .hero-right { width: 54%; }
+ .home-service-primary { grid-template-columns: repeat(2,minmax(0,1fr)); row-gap: 12px; }
+ .home-services-refined .home-service-card:nth-child(3) { border-left: 0; }
+}
+@media (max-width: 900px) { .site-header .logo .header-brand-mark { width: 48px; height: 48px; flex-basis: 48px; } }
+@media (max-width: 760px) {
+ .home-hero-refined .hero-content { min-height: 0; padding: 30px 20px 0; }
+ .home-hero-refined .hero-left { width: 100%; max-width: 620px; margin: 0 auto; }
+ .home-hero-refined .hero-left h1 { font-size: clamp(1.95rem,6vw,2.75rem); }
+ .home-hero-refined .hero-right { position: relative; inset: auto; width: auto; margin: 24px -20px 0; z-index: 0; }
+ .home-hero-refined .hero-right img.hero-vehicle-photo { width: 100%; height: auto; max-height: 390px; aspect-ratio: 4/3; object-fit: cover; }
+ .home-hero-refined .hero-right::after { background: linear-gradient(180deg,#111 0%,transparent 18%); }
+ .home-services-refined .section-heading h2 { gap: 10px; }
+ .home-services-refined .home-service-card { padding: 14px 12px; grid-template-columns: 32px minmax(0,1fr); gap: 8px; }
+ .home-service-card .home-service-icon { width: 30px; height: 30px; }
+ .home-services-refined .home-service-secondary { grid-template-columns: 1fr; }
+}
+@media (max-width: 420px) {
+ .home-service-primary { grid-template-columns: 1fr; }
+ .home-services-refined .home-service-card + .home-service-card { border-left: 0; border-top: 1px solid #e3e3e3; }
+}
