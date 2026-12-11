@@ -1,3 +1,11 @@
+/* =========================================================
+   A1 Action Safe & Lock
+   File: styles.css
+   Version: 1.0.3
+   Date: 2026-12-11
+   Purpose: Work Item #75 — homepage visual refinement.
+   Existing site styles preserved; scoped hero and brand adjustments.
+   ========================================================= */
 /* ===== GLOBAL RESET ===== */
 * {
   box-sizing: border-box;
@@ -1823,4 +1831,116 @@ section,
   font-size: 0.95rem;
   color: #5a534a;
   margin-bottom: 0;
+}
+
+/* ===== WORK ITEM #75: REFINED HOMEPAGE AND ORIGINAL HEADER LOGO ===== */
+.site-header .logo {
+  gap: 12px;
+}
+.site-header .logo .header-brand-mark {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 0;
+  flex: 0 0 60px;
+}
+.site-header .logo .header-brand-name {
+  font-size: 1.08rem;
+  font-weight: 800;
+  white-space: normal;
+}
+.home-hero-refined {
+  padding: clamp(40px, 5vw, 70px) 0;
+}
+.home-hero-refined .hero-content {
+  grid-template-columns: minmax(0, 1.45fr) minmax(240px, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+.home-hero-refined .hero-left .eyebrow {
+  color: #f5bd1c;
+  font-size: 0.86rem;
+  letter-spacing: .09em;
+}
+.home-hero-refined .hero-left h1 {
+  max-width: none;
+  font-size: clamp(2rem, 3.45vw, 3.1rem);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.home-hero-refined .hero-sub {
+  font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+}
+.home-hero-refined .hero-desc {
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+.home-hero-refined .hero-desc a {
+  color: #ffda69;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.home-hero-refined .hero-desc a:hover,
+.home-hero-refined .hero-desc a:focus-visible {
+  color: #fff;
+}
+.home-hero-refined .hero-actions .button-secondary {
+  background: transparent;
+  color: #f5bd1c;
+  border: 2px solid #f5bd1c;
+}
+.home-hero-refined .hero-actions .button-secondary:hover,
+.home-hero-refined .hero-actions .button-secondary:focus-visible {
+  background: #f5bd1c;
+  color: #111;
+}
+.home-hero-refined .hero-trust-strip {
+  font-size: .88rem;
+  color: #dedede;
+}
+.home-hero-refined .hero-alt-numbers {
+  font-size: .82rem;
+  color: #dedede;
+}
+.home-hero-refined .hero-right {
+  align-items: center;
+  padding: 0;
+}
+.home-hero-refined .hero-right img {
+  width: 100%;
+  max-width: 250px;
+}
+.home-hero-refined .hero-right img.hero-vehicle-photo {
+  max-width: 100%;
+  border-radius: 14px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+@media (max-width: 900px) {
+  .home-hero-refined .hero-content {
+    grid-template-columns: minmax(0, 1fr) minmax(180px, .65fr);
+  }
+  .site-header .logo .header-brand-mark {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+}
+@media (max-width: 680px) {
+  .home-hero-refined .hero-content {
+    grid-template-columns: 1fr;
+  }
+  .home-hero-refined .hero-left h1 {
+    font-size: clamp(1.95rem, 6vw, 2.6rem);
+  }
+  .home-hero-refined .hero-right {
+    justify-content: center;
+  }
+  .home-hero-refined .hero-right img {
+    max-width: 170px;
+  }
+  .home-hero-refined .hero-right img.hero-vehicle-photo {
+    max-width: 100%;
+  }
 }
