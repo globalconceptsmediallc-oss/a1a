@@ -2,8 +2,8 @@
 <!-- =========================================================
    A1 Action Safe & Lock
    File: melbourne-locksmith.html
-   Version: 1.0.1
-   Date: 2026-12-09
+   Version: 1.1.0
+   Date: 2026-12-11
    Status: Production
    Purpose: GCM OS Work Item #75 / Investigation #126.
    Changes: Distinct search intent, concise search metadata, clearer local
@@ -35,7 +35,8 @@
 
   <link rel="canonical" href="https://www.a1actionsafeandlock.com/melbourne-locksmith" />
 
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=1.0.4" />
+  <link rel="stylesheet" href="/melbourne-v1.1.0.css" />
 
   <meta property="og:title" content="Mobile Locksmith in Melbourne FL | A1 Action" />
 
@@ -87,7 +88,7 @@
   <script src="/js/seo-canonical.js"></script>
 </head>
 
-<body>
+<body class="melbourne-service-page">
 
   <div data-include="/partials/header.html"></div>
 
@@ -99,49 +100,45 @@
   <span>›</span>
   <span>Melbourne Locksmith</span>
 </nav>
-    <section class="section">
-      <div class="container city-hero-grid">
-
-        <div class="city-hero-copy">
-
-          <p class="eyebrow">Service Area</p>
-
-          <h1>Mobile Locksmith Services in Melbourne, Florida</h1>
-
-          <p class="section-intro">
-            Need a locksmith to come to your home, business or vehicle in Melbourne? A1 Action Safe &amp; Lock provides mobile lockout assistance, rekeying, lock repair and safe service, including 24/7 emergency help.
-          </p>
-
-          <p>Our Melbourne office is at 2460 Aurora Road, Melbourne, FL 32935. Call with your location and the type of lock or access issue so our team can discuss service availability. We also serve nearby <a href="/palm-bay-locksmith">Palm Bay</a> and <a href="/melbourne-beach-locksmith">Melbourne Beach</a>.</p>
-
+    <section class="melbourne-hero" aria-labelledby="melbourne-title">
+      <div class="melbourne-hero-art">
+        <img src="/images/melbourne-locksmith-hero.png" alt="Illustration of a locksmith servicing a residential front door lock" width="1648" height="928" loading="eager" fetchpriority="high" />
+        <span class="melbourne-art-credit">Illustrative service image</span>
+      </div>
+      <div class="container melbourne-hero-content">
+        <div class="melbourne-hero-copy">
+          <p class="eyebrow">Your Local Melbourne Locksmith &bull; Since 1974</p>
+          <h1 id="melbourne-title">Mobile Locksmith Services in Melbourne, Florida</h1>
+          <p class="melbourne-hero-sub">Local Professionals. 24/7 Emergency Help.</p>
+          <p class="melbourne-hero-description">Need a locksmith to come to your home, business or vehicle in Melbourne? A1 Action Safe &amp; Lock provides mobile lockout assistance, rekeying, lock repair and safe service, including 24/7 emergency help.</p>
           <div class="hero-actions">
-
-            <a href="tel:+13217524444" class="button button-primary">
-              Call 321-752-4444
-            </a>
-
-            <a href="tel:+13212420020" class="button button-secondary">
-              Alt: 321-242-0020
-            </a>
-
+            <a href="tel:+13217524444" class="button button-primary">Call 321-752-4444</a>
+            <a href="#melbourne-services" class="button button-secondary">Explore Our Services</a>
           </div>
-
+          <p class="melbourne-alt">Alternate office number: <a href="tel:+13212420020">321-242-0020</a></p>
+          <div class="melbourne-trust"><span>Residential &amp; Commercial</span><span>Mobile Service</span><span>Local Melbourne Office</span></div>
         </div>
-
-        <aside class="card city-hero-card">
-
-          <h2>Melbourne Service Area</h2>
-
-          <p>
-            Mobile service for Melbourne homes, businesses, medical offices and vehicles. For showroom assistance, contact our Aurora Road office. For nearby communities, see our <a href="/service-area">full service area</a>.
-          </p>
-
-        </aside>
-
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section melbourne-local" aria-labelledby="melbourne-local-title">
+      <div class="container melbourne-local-grid">
+        <figure class="melbourne-local-photo">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/View_of_Melbourne_Causeway_from_Kiwanis_Park%2C_Melbourne%2C_Florida.jpg/960px-View_of_Melbourne_Causeway_from_Kiwanis_Park%2C_Melbourne%2C_Florida.jpg" alt="Melbourne Causeway viewed from Kiwanis Park in Melbourne, Florida" width="960" height="720" loading="lazy" decoding="async" />
+          <figcaption>Melbourne Causeway from Kiwanis Park — <a href="https://commons.wikimedia.org/wiki/File:View_of_Melbourne_Causeway_from_Kiwanis_Park,_Melbourne,_Florida.jpg">Pokemonprime / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Display cropped.</figcaption>
+        </figure>
+        <div class="melbourne-local-copy">
+          <p class="eyebrow">Local Service &bull; Space Coast</p>
+          <h2 id="melbourne-local-title">Proudly Serving Melbourne, Florida</h2>
+          <p>Mobile service for Melbourne homes, businesses, medical offices and vehicles. For showroom assistance, contact our Aurora Road office.</p>
+          <p><strong>Our Melbourne office:</strong> 2460 Aurora Road, Melbourne, FL 32935. Call with your location and the type of lock or access issue so our team can discuss service availability.</p>
+          <p class="melbourne-nearby-title">Serving Melbourne and nearby communities:</p>
+          <div class="melbourne-nearby"><a href="/palm-bay-locksmith">Palm Bay</a><a href="/west-melbourne-locksmith">West Melbourne</a><a href="/melbourne-beach-locksmith">Melbourne Beach</a><a href="/service-area">Full service area</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt melbourne-services" id="melbourne-services">
 
       <div class="container">
 
@@ -161,7 +158,7 @@
 
           <article class="card">
 
-            <h3>Emergency Locksmith</h3>
+            <div class="melbourne-service-heading"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg><h3>Emergency Locksmith</h3></div>
 
             <p>
               Fast-response locksmith support for urgent lockouts, lost keys,
@@ -176,7 +173,7 @@
 
           <article class="card">
 
-            <h3>Residential Locksmith</h3>
+            <div class="melbourne-service-heading"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10"/></svg><h3>Residential Locksmith</h3></div>
 
             <p>
               Rekeying, lock repair, lock replacement, and home access support for Melbourne properties.
@@ -190,10 +187,10 @@
 
           <article class="card">
 
-            <h3>Automotive Locksmith</h3>
+            <div class="melbourne-service-heading"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 10 2-6h10l2 6M3 10h18v8H3zM5 18v2M19 18v2M7 14h1M16 14h1"/></svg><h3>Automotive Locksmith</h3></div>
 
             <p>
-              Mobile locksmith help for vehicle lockouts and automotive access issues throughout Melbourne.
+              Mobile locksmith help for vehicle lockouts, key duplication and automotive access issues throughout Melbourne.
             </p>
 
             <a href="/automotive-locksmith-services" class="button button-primary">
@@ -204,7 +201,7 @@
 
           <article class="card">
 
-            <h3>Commercial Locksmith</h3>
+            <div class="melbourne-service-heading"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h.01M15 7h.01M9 11h.01M15 11h.01M9 15h.01M15 15h.01M10 21v-3h4v3"/></svg><h3>Commercial Locksmith</h3></div>
 
             <p>
               Commercial locksmith support for offices, storefronts, lock changes,
@@ -219,7 +216,7 @@
 
           <article class="card">
 
-            <h3>Safe Services</h3>
+            <div class="melbourne-service-heading"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M12 8v8M8 12h8M18 8v8"/></svg><h3>Safe Services</h3></div>
 
             <p>
               Safe opening, lock service, combination help, and support for home and business safes.
