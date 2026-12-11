@@ -2,7 +2,7 @@
 <!-- =========================================================
    A1 Action Safe & Lock
    File: index.html
-   Version: 1.0.4
+   Version: 1.0.5
    Date: 2026-12-11
    Status: Production
    Purpose: GCM OS Work Item #75 / Investigation #126.
@@ -99,13 +99,13 @@
   <script src="/js/seo-canonical.js"></script>
 </head>
 
-<body>
+<body class="a1-homepage">
 <div data-include="/partials/header.html"></div>
   <main>
 
     <section class="hero-visual home-hero-refined">
 
-      <div class="hero-overlay"></div>
+      
 
       <div class="container hero-content">
 
@@ -136,9 +136,9 @@
           </div>
 
           <div class="hero-trust-strip">
-            <span>Residential &amp; Commercial</span>
-            <span>Mobile Service</span>
-            <span>Safe Services</span>
+            <span><svg class="home-service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m8 12 3 3 5-6"/></svg> Residential &amp; Commercial</span>
+            <span><svg class="home-service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h12v12H3zM15 9h4l3 4v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg> Mobile Service</span>
+            <span><svg class="home-service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg> 24/7 Emergency Help</span>
           </div>
 
           <p class="hero-alt-numbers">
@@ -166,7 +166,7 @@
  
 
     <!-- SERVICES -->
-    <section class="section" id="services">
+    <section class="section home-services-refined" id="services">
 
       <div class="container">
 
@@ -174,7 +174,7 @@
 
           <p class="eyebrow">Our Services</p>
 
-          <h2>Locksmith &amp; Safe Services in Melbourne &amp; Brevard County</h2>
+          <h2>Complete Locksmith &amp; Safe Services</h2>
 
           <p class="section-intro">
             Find the right service for your situation: <a href="/emergency-locksmith-services">emergency lockout assistance</a>, <a href="/residential-locksmith-services">home lock repair and rekeying</a>, <a href="/commercial-locksmith-services">commercial locksmith services</a>, <a href="/automotive-locksmith-services">vehicle lockout help</a> or <a href="/safe-services">safe opening and repair</a>.
@@ -182,8 +182,41 @@
 
         </div>
 
-        <div class="cards">
-
+        <div class="home-service-primary">
+          <article class="card home-service-card">
+            <svg class="home-service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10"/></svg>
+            <h3>Residential Locksmith</h3>
+            <p>Home lock changes, rekeying, lock repair, and residential security upgrades.</p>
+            <a href="/residential-locksmith-services" class="button">
+              Residential
+            </a>
+          </article>
+          <article class="card home-service-card">
+            <svg class="home-service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h.01M15 7h.01M9 11h.01M15 11h.01M9 15h.01M15 15h.01M10 21v-3h4v3"/></svg>
+            <h3>Commercial Locksmith</h3>
+            <p>Business lock systems, access solutions, and security support for local companies.</p>
+            <a href="/commercial-locksmith-services" class="button">
+              Commercial
+            </a>
+          </article>
+          <article class="card home-service-card">
+            <svg class="home-service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 10 2-6h10l2 6M3 10h18v8H3zM5 18v2M19 18v2M7 14h1M16 14h1"/></svg>
+            <h3>Automotive Locksmith</h3>
+            <p>Vehicle lockout assistance, key duplication and mobile locksmith service.</p>
+            <a href="/automotive-locksmith-services" class="button">
+              Automotive
+            </a>
+          </article>
+          <article class="card home-service-card">
+            <svg class="home-service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M12 8v8M8 12h8M18 8v8"/></svg>
+            <h3>Safe Services</h3>
+            <p>Safe opening, repair, lock issues, and combination help from an experienced technician.</p>
+            <a href="/safe-services" class="button">
+              Safe Services
+            </a>
+          </article>
+        </div>
+        <div class="cards home-service-secondary">
           <article class="card">
             <h3>Emergency Locksmith</h3>
             <p>24/7 lockout help and urgent access situations for home, auto, and business needs.</p>
@@ -191,39 +224,6 @@
               Emergency Service
             </a>
           </article>
-
-          <article class="card">
-            <h3>Automotive Locksmith</h3>
-            <p>Vehicle lockout assistance, key duplication and mobile locksmith service.</p>
-            <a href="/automotive-locksmith-services" class="button">
-              Automotive
-            </a>
-          </article>
-
-          <article class="card">
-            <h3>Residential Locksmith</h3>
-            <p>Home lock changes, rekeying, lock repair, and residential security upgrades.</p>
-            <a href="/residential-locksmith-services" class="button">
-              Residential
-            </a>
-          </article>
-
-          <article class="card">
-            <h3>Commercial Locksmith</h3>
-            <p>Business lock systems, access solutions, and security support for local companies.</p>
-            <a href="/commercial-locksmith-services" class="button">
-              Commercial
-            </a>
-          </article>
-
-          <article class="card">
-            <h3>Safe Services</h3>
-            <p>Safe opening, repair, lock issues, and combination help from an experienced technician.</p>
-            <a href="/safe-services" class="button">
-              Safe Services
-            </a>
-          </article>
-
           <article class="card">
             <h3>Melbourne Locksmith</h3>
             <p>Explore local mobile service, our Melbourne office location and help for homes, businesses and vehicles within the city.</p>
@@ -231,9 +231,7 @@
               Melbourne Locksmith Services
             </a>
           </article>
-
-        </div>
-      </div>
+        </div>  </div>
     </section>
 
     <div data-include="/partials/home-service-area-teaser.html"></div>
